@@ -1,0 +1,540 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-epics-3/rare-epics-3/lib-kadambariofbana00banarich-text/introduction.html">
+<link rel="prev" href="kadambari-of-bana.html">
+<link rel="next" href="kadambari.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=5edf9aa027"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Kādambarī of Bāṇa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kadambari-of-bana.html" class="md-nav__link">
+<span class="md-ellipsis">
+KĀDAMBARĪ OF BĀNA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="kadambari.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KĀDAMBARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="append-description-of-ujjayini.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPEND. / DESCRIPTION OF UJJAYINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vilasavati-s-attendants.html" class="md-nav__link">
+<span class="md-ellipsis">
+VILASAVATI'S ATTENDANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE story of Kādambarī is interesting for several reasons. It is a standard example of classical prose; it has enjoyed a long popularity as a romance; and it is one of the comparatively few Sanskrit works which can be assigned to a certain date, and so it can serve as a landmark in the history of Indian literature and Indian thought.</p>
+<p>Banabhatta, its author, lived in the reign of Harshavardhana of Thaneçar, the great king men- THE AUTHOR.</p>
+<p>tioned in many inscriptions,2 who extended his rule over the whole of Northern India, and from whose reign (A.D. 606) dates the Harsha era, used in Nepal. Bana, as he tells us, both in the 'Harsha-Carita' and in the introductory verses of 'Kādambarī,' was a Vātsyāyana Brahman. His mother died while he was yet young, and his father's tender care of him, recorded in the 'Harsha- Carita,'3 was doubtless in his memory as he recorded the unselfish love of Vaicampāyana's father in 'Kādambarī'<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">2</a></sup> (p. 22). In his youth he travelled much, and for a time 'came into reproach,' by reason of his unsettled life; but the experience gained in foreign lands turned his thoughts homewards, and he returned to his kin, and lived a life of quiet study in their midst. From this he was summoned to the court of King Harsha, who at first received him coldly, but afterwards attached him to his service; and Bana in the 'Harsha-Carita' relates his own life as a prelude to that of his master.</p>
+<p>The other works attributed to him are the 'Candika- çataka," or verses in honour of Candikā; a drama, 'The Pārvatīpariņaya'; and another, called 'Mukutatāditaka,' the existence of which is inferred from Gunavinayagani's commentary on the 'Nalacampū.' Professor Peterson also mentions that a verse of Bāņa's (' Subhāshitāvali,' 1087) is quoted by Kshemendra in his 'Aucityavicāracarcā,' with a statement that it is part of a description of Kādambari's sorrow in the absence of Candrapida, whence, he adds, 'it would seem that Bana wrote the story of Kadambari in verse as well as in prose,' and he gives some verses which may have come from such a work. Bana himself died, leaving ' Kadambari ' unfinished, and his son Bhushanabhatta took it up in the midst of a speech in which Kādambarī's sorrows are told, and continued the speech without a break, save for a few introductory verses in honour of his father, and in apology for his having undertaken the task, 'as its unfinished state was a grief to the good.' He continued the story on the same plan, and with careful, and, indeed, exaggerated, imitation of his father's style. The story of 'Kādambarī' is a very complex one, dealing as it does with the lives of two heroes, each THE PLOT OF Kādambarī.</p>
+<p>of whom is reborn twice on earth. (1-47) A learned parrot, named Vaiçampäyana, was brought by a Candala maiden to King Cudraka, and told him how it was carried from its birthplace in the Vindhyā<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">3</a></sup> Forest to the hermitage of the sage Jābāli, from whom it learnt the story of its former life.</p>
+<p>(47-95) Jābāli's story was as follows : Tarāpīda, King of Ujjayinī, won by penance a son, Candrāpīda, who was brought up with Vaicampāyana, son of his minister, Cukanāsa. In due time Candrāpīda was anointed as Crown Prince, and started on an expedition of world-conquest. At the end of it he reached Kailāsa, and, while resting there, was led one day in a vain chase of a pair of kinnaras to the shores of the Acchoda Lake. (95-141) There he beheld a young ascetic maiden, Mahāçvetā, who told him how she, being a Gandharva princess, had seen and loved a young Brahman Pundarika; how he, returning her feeling, had died from the torments of a love at variance with his vow; how a divine being had carried his body to the sky, and bidden her not to die, for she should be reunited with him; and how she awaited that time in a life of penance. (141-188) But her friend Kādambarī, another Gandharva princess, had vowed not to marry while Mahaçveta was in sorrow, and Mahaçveta invited</p>
+<p>&lt;math display="block"&gt;{cal V}^{ij} the prince to come to help her in dissuading Kādambarī from the rash vow. Love sprang up between the prince and Kādambarī at first sight; but a sudden summons from his father took him to Ujjayinī without farewell, while Kādambarī, thinking herself deserted, almost died of grief. (188-195) Meanwhile news came that his friend Vaiçampāyana, whom he had left in command of the army, had been strangely affected by the sight of the Acchoda Lake, and refused to leave it. The prince set out to find him, but in vain; and proceeding to the hermitage of Mahāçvetā, he found her in despair, because, in invoking on a young Brahman, who had rashly approached her, a curse to the effect that he should become a parrot, she learnt that she had slain Vaiçampāyana. At her words the prince fell dead from grief, and at that moment Kādambarī came to the hermitage. (195-202) Her resolve to follow him in death was broken by the promise of a voice from the sky that she and Mahāçvetā should both be reunited with their lovers, and she stayed to tend the prince's body, from which a divine radiance proceeded; while King Tārāpīda gave up his kingdom, and lived as a hermit near his son. (202 to end) Such was Jābāli's tale; and the parrot went on to say how, hearing it, the memory of its former love for Mahaçvetā was reawakened, and, though bidden to stay in the hermitage, it flew away, only to be caught and taken to the Candala princess. It was now brought by her to King Cüdraka, but knew no more. The Candala maiden thereupon declared to Cūdraka that she was the goddess Lakshmī, mother of Pundarīka or Vaicampāyana, and announced that the curse for him and Cūdraka was now</p>
+<p>Then Cudraka suddenly remembered his love for over. Kādambarī, and wasted away in longing for her, while a sudden touch of Kādambarī restored to life the Moon concealed in the body of Candrapida, the form that he still kept, because in it he had won her love. Now the Moon, as Candrapida and Cudraka, and Pundarika, in the human and parrot shape of Vaicampayana, having both fulfilled the curse of an unsuccessful love in two births on earth, were at last set free, and, receiving respectively the hands of Kādambarī and Mahāçvetā, lived happily ever afterwards. The plot is involved, and consists of stories within each other after the fashion long familiar to Europeans in the 'Arabian Nights'; but the author's skill in construction is shown by the fact that each of the minor stories is essential to the development of the plot, and it is not till quite the end that we see that Cudraka himself, the hearer of the story, is really the hero, and that his hearing the story is necessary to reawaken his love for Kādambarī, and so at the same time fulfil the terms of the curse that he should love in vain during two lives, and bring the second life to an end by his longing for reunion. It may help to make the plot clear if the threads of it are disentangled.</p>
+<p>The author in person tells all that happens to Cudraka (pp. 3-16 and pp. 205 to end). The parrot's tale (pp. 16- 205) includes that of Jābāli (pp. 47-202) concerning Candrāpīda, and Vaiçampāyana the Brahman, with the story told by Mahāçvetā (pp. 101-186) of her love for Pundarika.</p>
+<p>The story as told in the Kathā-Sarit-Sāgara of Somadeva1 differs in some respects from this.</p>
+<p>There THE STORY a Nishāda princess brought to King Sumanas AS TOLD IN a learned parrot, which told its life in the тие Катий-</p>
+<p>SARITforest, ended by a hunt in which its father was</p>
+<p>SÄGARA.</p>
+<p>killed, and the story of its past life narrated by the hermit Agastya. In this story a prince, Somaprabha, after an early life resembling that of Candrapida, was led in his pursuit of kinnaras to an ascetic maiden, Manorathaprabhā, whose story is that of Mahāçvetā, and she took him, at his own request, to see the maiden Makarandika, who had vowed not to marry while her friend was unwed. He was borne through the air by a Vidyadhara, and beheld Makarandika. They loved each other, and a marriage was arranged between them. The prince, however, was suddenly recalled by his father, and Makarandika's wild grief brought on her from her parents a curse that she should be born as a Nishāda.</p>
+<p>Too late they repented, and died of grief; and her father became a parrot, keeping from a former birth as a sage his memory of the ('astras, while her mother became a sow. Pulastya added that the curse would be over when the story was told in a king's court. The parrot's tale reminded King Sumanas of his former birth, and on the arrival of the ascetic maiden, sent by Civa, 'who is merciful to all his worshippers,' he again became the young hermit she had loved. Somaprabha, too, at Civa's bidding, went to the king's court, and at the sight of him the Nishāda regained the shape of Makarandikā, and became his wife; while the parrot 'left the body of a bird, and went to the home earned by his asceticism.' 'Thus,' the story ends, 'the appointed union of human<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">4</a></sup> beings certainly takes place in this world, though vast spaces intervene.'</p>
+<p>The main difference between the stories is in the persons affected by the curse; and here the artistic superiority of Bana is shown in his not attaching the degrading forms of birth to Kādambarī or her parents. The horse is given as a present to the hero by Indra, who sends him a message, saying : 'You are a Vidyādhara, and I give you the horse in memory of our former friendship. When you mount it you will be invincible.' The hero's marriage is arranged before his sudden departure, so that the grief of the heroine is due only to their separation, and not to the doubts on which Bana dwells so long. It appears possible that both this story and 'Kadambari' are taken from a common original now lost, which may be the Brihatkatha of Gunadhya.1 In that case the greater refinement of Bana's tale would be the result of genius giving grace to a story already familiar in a humbler guise.</p>
+<p>The author of the</p>
+<p>Sāhitya-Darpana2 speaks of the</p>
+<p>Kathā as follows: 'In the Kathā References to Kādambarī IN THE SAHITYA-DARPANA</p>
+<p>(tale), which is one of the species</p>
+<p>AND ELSEWHERE.</p>
+<p>of poetical composition in prose, a poetical matter is represented in verse, and sometimes the bar{mathbf{A}}mathbf{r}yā, and sometimes the Vaktra and Apavaktraka are the metres employed in it. It begins with stanzas in salutation to some divinity, as also descriptive of the behaviour of bad men and others.' To this the commentary adds: 'The "Kādambarī" of Bānabhatta is an example.' Professor Peterson corrects the translation of the words ' Kathāyām sarasam vastu padyair eva vinirmitam,' giving as their sense, 'A narration in prose, with here and there a stray verse or two, of matter already existing in a metrical form.'3 According to his rendering, the Kathā is in its essence a story claiming to be based on previous works in verse, whether in this case the original were Bana's own<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">5</a></sup> metrical version of 'Kādambarī,' or the work which was also the original of the Kathā-Sarit-Sāgara story.</p>
+<p>The story of Pundarika and Mahacveta receives mention, firstly, for the introduction of death, contrary to the canon; secondly, for the determination of the nature of their sorrow, and its poetic quality, and consequent appeal to the feelings of the reader. Firstly : (§ 215) ' Death, which is a condition to which one may be brought by love, is not described in poetry and the drama, where the other conditions, such as anxiety, etc., are constantly described, because it, instead of enhancing, causes the destruction of "Flavour."2 But it may be spoken of (1) as having nearly taken place, or (2) as being mentally wished for; and it is with propriety described (3) if there is to be, at no distant date, a restoration to life.' The commentary takes the story of Pundarika as an example of the third condition, and describes it as a 'case of pathetic separation.' Secondly: (§ 224) 'Either of two young lovers being dead, and being yet to be regained through some supernatural interposition, when the one left behind is sorrowful, then let it be called the separation of tender sadness' (karunaripralambha). The commentary gives Mahācvetā as the instance, and continues: 'But if the lost one be not regainable, or regainable only after transmigration in another body, the flavour is called the "Pathetic" simply, there being in this case no room for any admixture of the "Erotic"; but in the case just mentionedof Pundarika and Mahācveta-immediately on Sarasvati's declaration from the sky that the lovers should be reunited, there is the "Erotic in its form of tender sadness," for desire arises on the expectation of reunion, but PREVIOUSLY to Sarasvati's promise there was the "Pathetic"; such is the opinion of the competent authorities. And as for what some say in regard to the case of Pundarika and Mahaqveta, that "moreover AFTER the expectation of reunion, excited by Sarasvati's promise to that effect, there is merely your<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">6</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">7</a></sup> honour's variety of "love in absence," (§ 222) the one which you call "being abroad" (§ 221)-others hold it to be distinct. because of the presence of that distinction, DEATH, which is something else than merely being abroad.' These are the passages in which direct mention is made of 'Kādambarī.' and in § 735, which defines special mention (parisamkhybar{a}) as taking place ' when something is affirmed for the denial. expressed or understood, of something else similar to it,' the commentary adds: 'When founded upon a Paronomasia, it is peculiarly striking, e.g., "When that king, the conqueror of the world, was protecting the earth, the mixture of colours (or castes) was in painting, etc,"-a passage from the description of Cūdraka in "Kādambarī"</p>
+<p>References to Bana in other works are given by Professor Peterson, so that three only need be mentioned here. The first I owe to the kindness of Professor C. Bendall. In a collection of manuscripts at the British Museum (Or., 445-447) 'consisting chiefly of law-books transcribed (perhaps for some European) on European paper in the Telugu-Canarese character,' one, Or., 446 c., the Kāmandakīya-Nīti-Cāstra, contains on folios 128-131 a passage from 'Kādambarī' (pp. 76-84, infra)1 on the consecration of a crown-prince, and the duties and dangers of a king. forms part of an introduction to the Kāmandakīya-Nīti- Castra, and occurs without any hint of its being a quotation from another work. The author of the Nalacampū not only writes a verse in honour of Bana,2 but models his whole style upon him. A curious instance of the long popularity of 'Kādambarī' is that in the 'Durgeçanandinī' by Chattaji, an historical novel, published in 1871, and treating of the time of Akbar, the heroine is represented as reading in her boudoir the romance of 'Kādambarī.'3<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">8</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">9</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">10</a></sup></p>
+<p>It may be asked What is the value of 'Kādambarī' for</p>
+<p>European readers? and to different persons THE INTEREST OF 'KADAMBABL'</p>
+<p>the answer will doubtless be different. Historical interest, so far as that depends on the narration of historical facts, appears to be entirely lacking, though it may be that at some future time our knowledge from other sources may be so increased that we may recognise portraits and allusions in what seems now purely a work of romance. But in the wider sense in which history claims to deal with. the social ideas that belong to any epoch, 'Kādambarī' will always have value as representing the ways of thinking and feeling which were either customary or welcome at its own time, and which have continued to charm Indian readers. It is indeed true that it probably in many ways does not give a picture of contemporary manners, just as a mediaval illuminated manuscript often represents the dress and surroundings prior to the time of the illuminator, so as to gain the grace of remoteness bestowed by reverence for the past. In India, where change works but slowly, the description of the court and city life, where all the subjects show by outward tokens their sympathy with the joys and sorrows of their ruler, as in a Greek chorus, is vivid in its fidelity.1 The quiet yet busy life of the hermits in the forest, where the day is spent in worship and in peaceful toils, where at eve the sunbeams 'linger like birds on the crest of hill and tree,' and where night 'darkens all save the hearts of the hermits.' is full of charm.2<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">11</a></sup></p>
+<p>The coronation of the crown prince, the penances performed by the queen to win a son, the reverence paid to Mahākāla, also belong to our picture of the time.</p>
+<p>The description of Ujjayinī, surrounded by the Siprā, is too general in its terms to give a vivid notion of what it then</p>
+<p>The site of the temple of Mahākāla is still shown was. outside the ruins of the old town. A point of special interest is the argument against the custom of suicide on the death of a friend. Candrāpīda consoles Mahācvetā that she has not followed her lover in death by saying that one who kills himself at his friend's death makes that friend a sharer in the guilt, and can do no more for him in another world, whereas by living he can give help by sacrifices and</p>
+<p>Those, too, who die may not be reunited for offerings. thousands of births.</p>
+<p>In the 'Kathā-Koça'' a prince is dissuaded from following his wife to death because 'Even the idea of union with your beloved will be impossible when you are dead'; but the occurrence of the idea in a romance is more noteworthy than in a work which illustrates Jain doctrines. The question of food as affected by caste is touched on also (p. 205), when the Candala maiden tells the parrot that a Brahman may, in case of need, receive food of any kind, and that water poured on the ground, and fruit, are pure even when brought by the lowest. Another point to be remarked is the mention of followers of many sects as being present at court. Civa, especially under the name of Mahākāla at Ujjayinī, receives special worship, and Agni and the Mātrikās (p. 14) also receive reverence. The zenanas include aged ascetic women (p. 217); followers of the Arhat, Krishna, Vicravasa, Avalokitecvara, and Viriñca (p. 162); and the courtyard of Cukanāsa has Caivas and followers of Çakyamuni (p. 217), also Kshapanakas (explained by the Commentary as Digambaras).<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">12</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">13</a></sup> however, is described as having an bar{u}rnbar{u} (the hair meeting between the brows), which is one of Buddha's marks; but the Commentary describes the ūrnū as cakravartiprabhritīnām eva nānyasya, so probably it only belongs to Buddha as cakravarti, or universal ruler. This shows that the reign of Harsha was one of religious tolerance. Hiouen Thsang, indeed, claims him as a Buddhist at heart, and mentions his building Buddhist stupas,1 but he describes himself as a Caiva in the Madhuban grant,2 and the pre-eminence yielded in 'Kādambarī' to Çiva certainly shows that his was then the popular worship. Another source of interest in 'Kādambarī' lies in its contribution to folklore. It may perhaps contain nothing not found elsewhere, but the fact of its having a date gives it a value. The love of snakes for the breeze and for sandal-trees, the truth of dreams at the end of night, the magic circles, bathing in snake-ponds to gain a son, the mustard-seed and ghi put in a baby's mouth, may all be familiar ideas, but we have a date at which they were known and not despised. Does the appeal to the truth of her heart by Mahaçvetā in invoking the curse (p. 193) rest on the idea that fidelity to a husband confers supernatural power,3 or is it like the 'act of truth' by which Buddha often performs miracles in the ‘Jātaka ’? The unsettled chronology of Indian literature makes it impossible to work out at present Bana's THE STYLE OF relations with other Sanskrit writers.</p>
+<p>Pro- ' Kādambarī.'</p>
+<p>fessor Peterson,4 indeed, makes some interesting conjectures as to his connection with other authors of his own country, and also suggests, from similarity of phrase, that he may have fallen indirectly under the influence of Alexandrian literature. Be that as it may,<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">14</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">15</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">16</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">17</a></sup> he has been for many centuries a model of style, and it is therefore worth while to consider briefly the characteristics of his style compared with European standards.</p>
+<p>The first thing that strikes the reader is that the sense of proportion, the very foundation of style as we know it, is entirely absent. No topic is let go till the author can squeeze no more from it. In descriptions every possible minor detail is given in all its fulness; then follows a series of similes, and then a firework of puns. In speeches, be they lamentations or exhortations, grief is not assuaged, nor advice ended, till the same thing has been uttered with every existing variety of synonym. This defect, though it springs from the author's richness of resource and readiness of wit, makes the task of rendering in English the merit of the Sanskrit style an impossible one. It gives also a false impression; for to us a long description, if good, gives the effect of 'sweetness long drawn out,' and, if bad, brings drowsiness; whereas in Sanskrit the unending compounds suggest the impetuous rush of a torrent, and the similes and puns are like the play of light and shade on its waters. Bāna, according to Professor Weber,1 ' passes for the special representative of the Pañcali style,'2 which Bhoja, quoted in the commentary of the 'Sahitya-Darpana,' defines as 'a sweet and soft style characterized by force (ojas) and elegance (kanti), containing compounds of five or six words.' But style, which is to poetic charm as the body to the soul, varies with the sense to be expressed, and Bana in many of his speeches is perfectly simple and direct. Owing to the peacefulness of 'Kādambarī,' there is little opportunity for observing the rule that in the 'Kathā' letters 'ought not to be too rough, even when the flavour is furious.'3 Of the alliteration of initial consonants, the only long passage is in the description of Cukanāsa (p. 50), but in its subtler forms it constantly occurs.</p>
+<p>Of shorter passages there are several examples-e.g., Candra Candala<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">18</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">19</a></sup><sup id="fnref:p31-3"><a class="footnote-ref" href="#fn:p31-3">20</a></sup> (infra, p. 127); Candrāpīda Candālo (Sanskrit text, p. 416); Utkanthām sotkantham kanthe jagrāha (Ibid., p. 367); Kāmam sakāmam kuryām (Ibid., p. 350); Candrāpīda pīdanayā (Ibid., p. 370). The ornament of clesha, or paronomasia, which seems to arise from the untrained philological instinct of mankind seeking the fundamental identity of like sounds with apparently unlike meaning, and which lends dramatic intensity when, as sometimes in Shakespeare,1 a flash of passionate feeling reveals to the speaker an original sameness of meaning in words seemingly far apart, is by Bana used purely as an adornment. He speaks of pleasant stories interwoven with puns 'as jasmine garlands with campak buds,' and they abound in his descriptions.</p>
+<p>The rasanopambar{a},2 or girdle of similes, is exemplified (p. 115), 'As youth to beauty, love to youth, spring to love ' so was Kapiñjala to Pundarīka. Vishamam (incongruity) is the figure used in 'the brightness of his glory, free from heat, consumed his foes; constant, ever roamed' (p. 48). It can scarcely be separated from rirodha (contradiction)-often used, as in 'I will allay on the funeral pyre the fever which the moon, sandal, and all cool things have increased' (p. 195)-or from vicitram3 (strangeness), where an act is contrary to its apparent purpose: 'There lives not the man whom the virtues of the most courteous lady Kādambarī do not discourteously enslave' (p. 159). Arthāpatti4 (a fortiori conclusion) is exemplified in 'Even the senseless trees, robed in bark, seem like fellow-ascetics of this holy man. How much more, then, living beings endowed with sense!' (p. 43). Time and space would alike fail for analysis of Bana's similes according to the rules of the 'Sāhitya-Darpana.'5<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">21</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">22</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">23</a></sup><sup id="fnref:p32-4"><a class="footnote-ref" href="#fn:p32-4">24</a></sup><sup id="fnref:p32-5"><a class="footnote-ref" href="#fn:p32-5">25</a></sup> The author of the 'Raghavapandaviya' considers Subandhu and Bana as his only equals in vakrokti, or crooked speech, and the fault of a 'meaning to be guessed out' ('Sāhitya- Darpana,' § 574) is not rare. The 'Kāvya-Prakāça,' in addition to the references given by Professor Peterson, quotes a stanza describing a horse in the 'Harsha-Carita' (chap. iii.) as an example of srabhārokti.</p>
+<p>The hero belongs to the division described as the high-spirited, but temperate and firm ('Sāhitya-Darpaņa,' § 64), i.e., he who is 'not given to boasting, placable, very profound, with great self-command, resolute, whose self-esteem is concealed, and faithful to his engagements,' and who has the 'eight manly qualities' of 'brilliancy, vivacity, sweetness of temper, depth of character, steadfastness, keen sense of honour, gallantry, and magnanimity' (Ibid., § 89). Kādambarī is the type of the youthful heroine who feels love for the first time, is shy, and gentle even in indignation (Ibid., S 98). The companions of each are also those declared in the books of rhetoric to be appropriate.</p>
+<p>The work which most invites comparison with 'Kādambarī' is one far removed from it in place and LITERARY time-Spenser's 'Faerie Queene.' Both have PARALLELS.</p>
+<p>in great measure the same faults and the same virtues. The lack of proportion,-due partly to too large a plan, partly to an imagination wandering at willthe absence of visualization - which in Spenser produces sometimes a line like</p>
+<p>' A lovely Ladie rode him faire besideUpon a lowly Asse more white then snow,Yet she much whiter,' and in Bana many a description like that of Mahaçveta's fairness (pp. 95-97)-the undiscriminating praise bestowed on those whom they would fain honour, the shadowy nature of many of their personages, and the intricacies in which the story loses itself, are faults common to both.</p>
+<p>Both. too, by a strange coincidence, died with their work unfinished. But if they have the same faults, they have also many of the same virtues.</p>
+<p>The love of what is beautiful and pure both in character and the world around. tenderness of heart, a gentle spirit troubled by the disquiet of life,1 grace and sweetness of style, and idyllic simplicity, are common to both. Though, however, Candrapida may have the chivalry and reverence of the Red Cross Knight, and Una share with Kādambarī or Rohiņī 'nobility, tenderness, loftiness of soul, devotion and charm,'2 the English hero and heroine are more real and more strenuous. are, indeed, told in one hurried sentence of the heroic deeds of Candrapida in his world-conquest, and his self-control and firmness are often insisted on; but as he appears throughout the book, his self-control is constantly broken down by affection or grief, and his firmness destroyed by a timid balancing of conflicting duties, while his real virtue is his unfailing gentleness and courtesy. Nor could Kādambarī, like Una, bid him, in any conflict, 'Add faith unto your force, and be not faint.' She is, perhaps, in youth and entire self-surrender, more like Shakespeare's Juliet, but she lacks her courage and resolve.</p>
+<p>The likeness of spirit between these two leads to the question, Had Bana, like Spenser, any purpose, THE PURPOSE of 'KADAMBARL' ethical or political, underlying his story?</p>
+<p>On the surface it is pure romance, and it is hard to believe that he had any motive but the simple delight of self-expression and love for the children of his own imagination. He only claims to tell a story 'tender with the charm of gracious speech, that comes of itself, like a bride, to the possession of its lord ';3 but it may be that he gladly gathered up in old age the fruits of his life's experience, and that his own memory of his father's tenderness to his childhood, of the temptations of youth, and of the dangers of prosperity and flattery that assail the heart of kings, was not used only to adorn a tale, but to be a guide to others on the perilous path of life. Be that as it may, the interest of 'Kādambarī,' like that of the 'Faerie<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">26</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">27</a></sup> Queene,' does not depend for us now on any underlying purpose, but on the picture it presents in itself of the life and thought of a world removed in time, but not in sympathy, from our own; on the fresh understanding it gives of those who are in the widest sense our fellowcountrymen; and on the charm, to quote the beautiful words of Professor Peterson, 'of a story of human sorrow and divine consolation, of death and the passionate longing for a union after death, that goes straight from the heart of one who had himself felt the pang, and nursed the hope, to us who are of like frame with him . . . the story which from the beginning of time mortal ears have yearned to hear, but which mortal lips have never spoken.' The translation of Bana presents much difficulty from the elaboration of his style, and it has been a THE PLAN OF THE specially hard task, and sometimes an im- TRANSLATION.</p>
+<p>possible one, to give any rendering of the constant play on words in which he delights. I have sometimes endeavoured to give what might be an English equivalent, and in such cases I have added in a note the literal meaning of both alternatives; perhaps too much freedom may have been used, and sometimes also the best alternative may not have been chosen to place in the text; but those who have most experience will know how hard it is to do otherwise than fail. Some long descriptions have been omitted, such, e.g., as a passage of several pages describing how the dust rose under the feet of Candrapida's army, and others where there seemed no special interest or variety to redeem their tediousness.</p>
+<p>A list of these omissions1 is given at the end, together with an appendix, in which a few passages, chiefly interesting as mentioning religious sects, are added. I have acted on Professor Cowell's advice as to the principle on which omissions are made, as also in giving only a full abstract, and not a translation, of the continuation of 'Kādambarī' by<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">28</a></sup> Bhūshana. It is so entirely an imitation of his father's work in style, with all his faults, and without the originality that redeems them, that it would not reward translation. In my abstract I have kept the direct narration as more simple, but even when passages are given rather fully, it does not profess in any case to be more than a very free rendering; sometimes only the sense of a whole passage is summed up. I regret that the system of transliteration approved by the Royal Asiatic Society came too late for adoption here. The edition of 'Kādambarī' to which the references in the text are given is that of the Nirnaya-Sāgara Press (Bombay, · 1890), which the full commentary makes indispensable, but I have also throughout made use of Professor Peterson's edition (Bombay Sanskrit Series, No. xxiv.). For the last half of the Second Part1 I have referred to an anonymous literal translation, published by the New Britannia Press Depository, 78, Amherst Street, Calcutta. I have now to offer my grateful thanks to the Secretary of State for India, without whose kind help the volume could not have been published. I have also to thank Miss C. M. Duff for allowing me to use the MS. of her 'Indian Chronology'; Miss E. Dale, of Girton College, for botanical notes, which I regret that want of space prevented my printing in full; Mr. C. Tawney, librarian of the Indian Office, for information as to the sources of Indian fiction: Mr. F. F. Arbuthnot and Professor Rhys-Davids, for valuable advice; Professor C. Bendall, for his description of the Kāmandakīya-Nitī-Çāstra, and his constant kindness about my work; Mr. F. W. Thomas, of Trinity College, for letting me see the proof-sheets of the translation of the 'Harsha Carita': and others for suggested renderings of difficult phrases, and for help of various kinds. But especially my thanks are due to Professor Cowell2<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">29</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">30</a></sup> for a generosity and unwearied helpfulness which all his pupils know, and which perhaps few but they could imagine. I read through with him the whole of the First Part before translating it myself, so that mistakes in the translation, many as they may be, can arise only from misunderstanding on my part, from too great freedom of rendering, or from failing to have recourse to the knowledge he so freely gives.</p>
+<p>· Vrihatsahāyah kāryāntam kshodiyānapi gacchati;</p>
+<p>Sambhuyambodhim abhyeti mahanadya nagapaga.'</p>
+<p><em>Scan pages 20–37 of the <a href="https://archive.org/details/kadambariofbana00banarich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>It is needless to give here more than the few facts essential for the understanding of 'Kadambari,' for the life and times of Bana will probably be treated of in the translation of the 'Harsha-Carita' by Professor Cowell and Mr. Thomas in this series; and Professor Peterson's Introduction to his edition of 'Kādambarī' (Bombay Sanskrit Series, 1889) deals fully with Bāņa's place in literature. The facts here given are, for the most part, taken from the latter work. ^2 vec{E}.g., the Madhuban grant of Sam 25, E. I. i., 67 ff. For this and other chronological references I am indebted to Miss C. M. Duff, who has let me use the MS. of her 'Chronology of India.'&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>For Bāna's early life, V. 'Harsha-Carita,' chs. i., ii. I have to thank Mr. F. W. Thomas for allowing me to see the proof-sheets of his translation.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Peterson, 'Kādambarī,' pp. 96-98; and 'The Subhāshitāvali,'edited by Peterson (Bombay Sanskrit Series, 1886), pp. 62-66.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Translated by Mr. C. Tawney (Calcutta, 1884), vol. ii., pp. 17-26. Somadeva's date is about A.D. 1063. V. Peterson, 'Kādambarī,' pp. 82-96. 2 Translated by Ballantyno and Pramadā-Dāsa-Mitra (Calcutta, 1875), [Skt.] 567. The italics represent words supplied by the translators.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>' Kādambarī,' p. 69.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Professor Peterson does not, however, make this deduction in favour of Bāņa's own version.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>I.e., rasa, poetic charm.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>' Kādambarī,' Nirņaya Sāgara Press, Bombay, pp. 205-221. ' Evam samatikrāmatsu-ājagāma.'&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>Bombay edition, p. 6.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>Professor Cowell's review of 'A Bengali Historical Novel.' Macmillan, April, 1872.&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>V. Peterson, 'Kādambarī,' p. 42.2 Indeed, this description is so like in spirit to that of Clairvaux,that I cannot forbear quoting a few lines of the latter. The writerdescribes the workshops where the brethren la is raised by the toils of the brethren to the level of the Abbey; itthrows half its water into the Abbey, 'as if to salute the brethren, and seems to excuse itself for not coming in its whole force.' Then 'it returns with rapid current to the stream, and renders to it, inthe name of Clairvaux, thanks for all the services which it has performed.' The writer then goes on to tell of the fountain which, protected by a grassy pavilion, rises from the mountain, and is quicklyengulfed in the valley, 'offering itself to charm the sight and supply the wants of the brethren, as if it were not willing to have communition with any others than saints.' This last is surely a touch worthy The king,2 of Bāņa. V. Dr. Eale's' translation of 'St. Bernard's Works.' London, 1889, vol. ii., pp. 462-467.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Translated by Mr. C. Tawney. Oriental Translation Fund Series. p. 113.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>V. 'Kādambarī,' Nirņava Sāgara, p. 19, l. 2.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>' Hiouen Thsang.,' translated by St. Julien, ' Mémoires sur lesContrées Occidentales,' I., pp. 247-265. Cf. also 'Harsha-Carita,' ch. viii.(p. 236 of the translation), where he pays great honour to a Buddhist sage.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>E. I. i. 67.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>V. 'Kathā-Sarit-Sāgara,' i. 505.&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>V. ' Kādambarī,' pp. 97-104.&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>V. 'History of Indian Literature,' translation, London, 1878, p. 232.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>V. 'Sāhitya-Darpana,' [Skt.] 626-628.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-3">
+<p>Ibid., [Skt.] 630.&#160;<a class="footnote-backref" href="#fnref:p31-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Not on thy sole, but on thy soul, harsh Jew,</p>
+<p>Thou makest thy knife keen.'&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Merchant of Venice,' IV. 1, 128 (Globe edition). 'Now is it Rome indeed, and room enough,</p>
+<p>When there is in it but one only man.'</p>
+<p>'Julius Cæsar,' I. 2, 156.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>V. 'Sāhitya-Darpaņa,' [Skt.] 664.&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-4">
+<p>Ibid., [Skt.] 718-722.&#160;<a class="footnote-backref" href="#fnref:p32-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-5">
+<p>Ibid., [Skt.] 739. b V. Peterson, 'Kādambarī,' p. 86.&#160;<a class="footnote-backref" href="#fnref:p32-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Cf. Spenser's stanzas on Mutability.2 V. infra, p. 208. 3 V. in&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>V. infra, p. 2.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>The list looks long, but the pages in the 'Nirṇaya-Sāgara ' editioncontain frequently but few lines, and many of the omissions are a lineor two of oft-repeated similes.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Beginning at p. 586 of the 'Nirnaya-Sāgara' edition.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>I here take the opportunity to acknowledge what by an oversight was omitted in its proper place, my indebtedness to Professor Cowellfor the rendering into English verse of two couplets given on pp. 11 and 113.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="kadambari-of-bana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: KĀDAMBARĪ OF BĀNA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+KĀDAMBARĪ OF BĀNA
+</div>
+</div>
+</a>
+<a href="kadambari.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. KĀDAMBARI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. KĀDAMBARI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
